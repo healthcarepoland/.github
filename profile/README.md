@@ -6,7 +6,8 @@
 
 <p align="center">
   <b>Open, auditable digital infrastructure for hospitals.</b><br>
-  <a href="https://healthcarepoland.pl">healthcarepoland.pl</a> · <a href="mailto:global@healthcarepoland.pl">global@healthcarepoland.pl</a> · Warsaw, Poland
+  <a href="https://healthcarepoland.pl">healthcarepoland.pl</a> · <a href="mailto:global@healthcarepoland.pl">global@healthcarepoland.pl</a> · Warsaw, Poland<br>
+  <a href="https://huggingface.co/healthcarepoland">Hugging Face</a> · <a href="https://www.linkedin.com/company/healthcarepoland">LinkedIn</a> · <a href="https://x.com/healthcarepol">X</a> · <a href="https://www.facebook.com/healthcarepoland">Facebook</a>
 </p>
 
 ---
@@ -19,6 +20,7 @@
 | --- | --- | --- |
 | **OpenHIS core** | HCPL distribution based on OpenEMR | In preparation |
 | **Integration tools** | Connectors and tools offered by HCPL for integration with OpenHIS (FHIR / HL7 / API) | In preparation |
+| **AI models and datasets** | Published on [Hugging Face](https://huggingface.co/healthcarepoland) | In preparation |
 
 ## Principles
 
